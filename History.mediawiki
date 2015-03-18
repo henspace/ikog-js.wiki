@@ -1,0 +1,39 @@
+
+I'll try to keep this up with the changes as and when they occur.
+* 2.0.33 2015-03-18
+** Moved to Github
+** Changed to latest oauth for Dropbox.
+* 2.0.32 2014-11-29
+** Added USE command to the internal help. I.e. HELP USE.
+* 2.0.31 2014-11-28
+** Moved help to this wiki.
+* 2.0.30 2014-11-26
+** Moved help from Wikispaces.
+** Correct help for list.
+* 2.0.29 2013-05-26
+** Increased base font size.
+** Remove timer from help. Correct command is 2.
+* 2.0.28 2013-05-26
+** Modification to font sizes so that it scales better on mobile devices.
+* 2.0.27 2013-05-26
+** Improvement to console mode switching to ensure tasks scroll into view.
+*2.0.26 2013-05-26
+** Bug fix. Whoops. Error in script for new installations that stopped the application starting.
+* 2.0.25 2013-05-26
+** Slight modification to margins for conventional mode.
+* 2.0.24 2013-05-26
+** Added a new display mode. See [[Console mode]].
+*2.0.22 2013-01-13
+** Bug fix. Import now marks the task list as requiring a save.
+* 2.0.21 2013-01-04
+** Import command added. See Import.
+** Export command now automatically opens save dialog. See Extras.
+*2.0.20 2013-01-04
+** You can now export data using the Export command. See Extras.
+* 2.0.19 2013-01-03
+** You can now add email links to descriptions. See Formatting.
+* 2.0.18 2012-12-07
+** Extend command now works with tasks that don't have a secret.
+** Show command now shows correct task id
+* 2.0.17 2012-12-07
+** You can now add web links to descriptions. See Formatting.
