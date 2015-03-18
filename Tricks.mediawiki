@@ -1,0 +1,15 @@
+There are a lot of commands tucked away in iKog-js and sometimes it might not be obvious just how quickly you can manipulate your todo list. The little tricks below just use standard commands but can really help you get around your tasks quickly. They won't make much sense until you've checked out the other topics though, so make sure you've read those first.
+
+First, make sure you use review mode so that you can skip to the next task just by hitting enter.
+
+ V1
+
+Okay, I can't do that today, let's postpone the current task until tomorrow.
+
+ m ^ :d+1
+
+Hmm. I've finished that task.
+
+ k ^
+
+More ideas will come soon.
