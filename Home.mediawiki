@@ -1,4 +1,4 @@
-= About =
+I'm in the process of migrating the existing wiki to Github. At the moment the old one is [http://henspace.com/wiki/pmwiki.php?n=Ikog-js.Ikog-js here].
 
 iKog-js is a deceptively powerful task and todo list manager. It originally started life as a console application but I've recently rewritten it as web-based application; who knows why? Even though it's browser based, the application was originally designed to retain the look and feel of a console application; if you don't like working with a console, then iKog-js is probably not for you. If you're a console junkie, then why not give it a go? From version 2.0.24, you can use a more conventional user interface: see [[Console mode]].
 
