@@ -1,0 +1,13 @@
+If you use contexts in your task management, you can easily add them to your task. Contexts are an important part of Getting Things Done® David Allen & Co.. It might be worth checking it out if you're interested.
+
+To add contexts, just add them to the task, preceded by the @ character. E.g.
+
+ + Install my new network card @Computer @Work
+
+ikog-js also includes a predefined set of [[Abbreviations]]. You can list all the current abbreviations by entering:
+
+ AB ?
+
+Using the abbreviations, the above task could have been entered as follows:
+
+ + Install my new network card @C @W
