@@ -1,0 +1,9 @@
+iKog-js supports two display modes: console, and conventional. In console mode, the display simulates a computer terminal; great for terminal gurus. In conventional mode, the display looks a bit more like a standard web page. To switch between modes, just use the console command.
+
+To switch on the console simulator, use CONSOLE ON.
+
+ CONSOLE ON
+
+To switch off the console simulator, use CONSOLE OFF. This display is probably better on mobile devices.
+
+ CONSOLE OFF
