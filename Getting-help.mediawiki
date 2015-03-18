@@ -1,0 +1,11 @@
+To get a brief help reminder, just enter HELP or ?.
+
+If you need help on a particular command, just enter HELP or ? followed by the command you want help with. E.g.
+
+ HELP add
+
+If you want to read this manual, just enter:
+
+ HELP online
+
+Given that you're already reading this, you probably knew that.
