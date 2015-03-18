@@ -23,7 +23,7 @@ iKog-js supports some simple markup for your tasks. These are shown in the table
 | ''italic''
 |-
 | underline
-| <nowiki>__underline__</nowiki>
+| <nowiki>_</nowiki><nowiki>_</nowiki>underline<nowiki>_</nowiki><nowiki>_</nowiki>
 | <u>underline</u>
 |-
 | web link (http or https)
