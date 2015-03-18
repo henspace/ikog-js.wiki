@@ -27,12 +27,12 @@ iKog-js supports some simple markup for your tasks. These are shown in the table
 | <u>underline</u>
 |-
 | web link (http or https)
-| <nowiki>[[http://henspace.com]]</nowiki>
+| <nowiki>[</nowiki><nowiki>[<nowiki>http://henspace.com<nowiki>]</nowiki><nowiki>]</nowiki>
 | <nowiki>http://henspace.com</nowiki>
 |-
 | email link
-| <nowiki>[[somebody@somewhere.com]]</nowiki>
-| <nowiki>mailto:somebody@somewhere.com</nowiki> ||
+| <nowiki>[</nowiki><nowiki>[</nowiki>somebody@somewhere.com<nowiki>]</nowiki><nowiki>]</nowiki>
+| <nowiki>mailto:</nowiki><nowiki>somebody@</nowiki><nowiki>somewhere.com</nowiki>
 |}
 
 == Accented characters ==
