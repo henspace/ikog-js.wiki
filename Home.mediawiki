@@ -1,10 +1,9 @@
-I'm in the process of migrating the existing wiki to Github. At the moment the old one is [http://henspace.com/wiki/pmwiki.php?n=Ikog-js.Ikog-js here].
-= About =
+== About ==
 iKog-js is a deceptively powerful task and todo list manager. It originally started life as a console application but I've recently rewritten it as web-based application; who knows why? Even though it's browser based, the application was originally designed to retain the look and feel of a console application; if you don't like working with a console, then iKog-js is probably not for you. If you're a console junkie, then why not give it a go? From version 2.0.24, you can use a more conventional user interface: see [[Console mode]].
 
 The application has a number of features based on the Getting Things Done&reg; (GTD&reg;) techniques. These are registered trademarks of David Allen & Co. and are duly acknowledged.
 
-= How to use it = 
+== How to use it == 
 If you haven't got iKog-js running yet, it's over at https://henspace.github.io/ikog-js/ikog-js/. 
 
 The program itself looks like a normal console program, so at the bottom you should find the command prompt. This is where you type your tasks. The prompt also shows you the current file you're working on and its location. An example is shown below.
