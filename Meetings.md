@@ -1,0 +1,1 @@
+If you have a task with an @Meeting context and a due date, then it is given an even higher priority. I.e your most important tasks are those with a due date equal to today or earlier and with the @Meeting context. These are then followed by overdue tasks without the @Meeting context. See also [[Priorities]].
