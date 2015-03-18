@@ -1,0 +1,19 @@
+There are a few sneaky commands that you can use with iKog-js: These are listed below.
+
+!!The two minute timer
+
+GTD&reg; suggests that jobs you can finish in under two minutes should be tackled straightaway rather than being placed on a todo list. Enter 2 to start your two minute timer.
+
+ 2
+
+== Clear the screen ==
+
+The CLEARSCREEN or CLS command will clear the display. Your tasks are not affected.
+
+ CLEARSCREEN
+
+== List all commands ==
+
+The following command will list all the available commands in iKog-js.
+
+ COMMANDS
