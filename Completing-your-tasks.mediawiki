@@ -1,0 +1,15 @@
+To complete a task, you just remove it from the list by using the KILL command followed by the id of the command you want to remove. Shortcuts for the kill command are K or X. As normal, you can use ^ or . to refer to the current task. If you try to remove any task other than the currently displayed one, the task will be displayed and you will be asked to confirm your action. If you try to remove the currently displayed task, you will not need to confirm your action... be careful.
+
+e.g.
+
+ KILL 5
+
+ K 7
+
+ X ^
+
+Note that after you remove a task, the numbering of the others will change.
+
+To get rid of all your tasks, use the CLEAR command.
+
+ CLEAR
