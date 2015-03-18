@@ -1,0 +1,7 @@
+== Font sizes inconsistent on Firefox Mobile ==
+
+This is a known bug with Firefox and is caused by the text inflation -- https://bugzilla.mozilla.org/show_bug.cgi?id=707195. To get round it, go to Firefox's Settings and then select Text size. Set this to Tiny by clicking the small A until the font is at it smallest. That should sort it and you can then use your normal zoom to make it all readable again.
+
+== Can't use Dropbox with IE ==
+
+Unfortunately you can't use Dropbox storage with IE. This is because IE only allows cross-domain requests between sites using the same scheme; because Dropbox is using https, iKog-js would need to be running on https. Hey, that would cost me money and I'm doing all this for free -- give me a break:)
