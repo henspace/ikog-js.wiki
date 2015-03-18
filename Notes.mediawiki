@@ -1,0 +1,5 @@
+If you use the @Note context then the task is given the lowest priority; notes don't need action. You can also create a note by using the NOTE command. E.g
+
+ @Note iKog-js is much more powerful than I thought.
+
+See also [[Priorities]].
