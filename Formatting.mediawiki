@@ -75,6 +75,6 @@ iKog-js supports some simple markup for your tasks. These are shown in the table
 You can also include html entities by enclosing the entity in [], but without the leading &.
 So to get a copyright symbol enter, [copy;].
 
-If you need to use a special formatting character without it being converted, just precede the character with \ to escape it. So //test// will give you ,,test,, but \/\/test\/\/ will give you //test//.
+If you need to use a special formatting character without it being converted, just precede the character with \ to escape it. So //test// will give you ''test'' but \/\/test\/\/ will give you //test//.
 
 If you need more formatting, then you are probably spending too much time making it all look pretty and not enough time doing the tasks - hey, but what do I know? ;)
